@@ -1,191 +1,391 @@
- body {
-     background-color: antiquewhite;
-     font-family: "DM Sans", sans-serif;
-     font-optical-sizing: auto;
-     font-weight: 300px;
-     font-style: normal;
-   }
+ /* ==================== ESTILO BASE ==================== */
+body {
+  background-color: antiquewhite;
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  margin: 0;
+}
 
+* {
+  box-sizing: border-box;
+}
+
+/* ==================== HEADER ==================== */
 header {
-    background-color:#255538 ;
-    border-radius: 5px;
-    
+  background-color: #255538;
+  border-radius: 5px;
 }
 
-#botondeluna{
-    width: 20px;
-    height: 20px;
-    border-radius: 50px;
-}
-a{
-    text-decoration: none;
-    color: black;
-    font-family: sans-serif
-}
-;
-
-.principalfoto{
-    background-image: url(../img/5a80e6e1cd7c7ea0f50d200b0ad11587.png);
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    position: relative;
-    border-radius: 5px;
-    width: 100%;
-    height: 350px;
-    max-width: 1240px;
-    border: 0px solid white;
-    margin: 15px auto;
-}
-#titulopricinpal{
-    color: white;
-}
-footer{
-    background-color:#255538 ;
-    border-radius: 5;
-    
-}
-#footer{
-    color: white;
+#botondeluna {
+  width: 20px;
+  height: 20px;
+  border-radius: 50px;
 }
 
-div {
-    width: 80%;
-    
-    background-color: white;
-    
-    border: 1px none antiquewhite ;
-border-radius: 5px;
-display: block;
-unicode-bidi: isolate;
-}
-img{
-    width: 280px;
-    height: 180px;
-    
-    padding-right: 20px;
-    border-radius: 5px;
-    object-fit: cover;
-    padding-left: 20px;
-    
+a {
+  text-decoration: none;
+  color: black;
+  font-family: sans-serif;
 }
 
-.grid{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    grid-template-rows: 300px 300px 300px;
-    gap: 3em;
-    background-color: antiquewhite;
-    
-    
-
-}
-h2{
-    color: #7E4333;
-    ;
-}
-.darkMode{
-    background-color: #161616;
-    color: #F2F2F2;
-    .grid{
-        background-color:#161616;
-    }
-    h2{
-        color: white;
-    }
-    div{
-        background-color: #2F2F2F;
-    }
-    a{
-        color: white;
-    }
-}
-*{
-    box-sizing: border-box;
-    margin: 0;
-}
 #flex-container {
-    display: flex;
-   justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px 20px;
+}
 
+#flex-container a,
+#flex-container button {
+  margin: 5px;
 }
 
 #bitcook,
 button,
-#linkParaElForm{
-    
-    height: 35px;
-   
-    color: white;
-    padding: 5px;
-
-}
-#linkParaElForm{
-    padding-left: 1600px;
+#linkParaElForm {
+  height: 35px;
+  color: white;
+  padding: 5px;
 }
 
-#container-flex{
-    display: flex;
-   justify-content: space-between;
-   
+#linkParaElForm {
+  padding-left: 1600px;
 }
+
+/* ==================== FOOTER ==================== */
+footer {
+  background-color: #255538;
+  border-radius: 5px;
+}
+
+#footer {
+  color: white;
+}
+
+#container-flex {
+  display: flex;
+  justify-content: space-between;
+}
+
 #bitcook,
-#Elbitcook
-{
-    font-family: serif;
-}
-#Elbitcook
-{
-    width: 350px;
-    height: 50px;
-   
-    color: white;
-    padding: 20px;
-}
-#footer{
-    font-family: sans-serif;
-}
-#recipe{
-    padding: 25px;
-    font-family:serif;
-}
-li{
-    font-family: sans-serif;
-}
-#bogotabitinstitute{
-    background-color: #255538;
-    padding: 5px;
-    padding-left: 1200px;
-}
-@media (max-width : 768px) {
-    main{
-        #grid-container{
-            display: grid;
-            max-width: 1240px;
-            grid-template-rows: 100px 450px 450px 450px ;
-            grid-template-columns: 1fr 1fr;
-            grid-template-areas: 
-              ' receta1 receta2'
-              ' receta3 receta4'
-              ' receta5 receta6';
-            gap: 1em;
-            margin: auto;
-        }
-
-    }
+#Elbitcook {
+  font-family: serif;
 }
 
-@media (max-width: 550px) {
-    main {
-        #grid-container{
-            display: flex;
-            margin: 0 auto;
-            max-width: 1240px;
-            flex-direction: column;
-            gap: 1em;
-        }
-    }
+#Elbitcook {
+  width: 350px;
+  height: 50px;
+  color: white;
+  padding: 20px;
+}
+
+#bogotabitinstitute {
+  background-color: #255538;
+  padding: 5px;
+  padding-left: 1200px;
+}
+
+/* ==================== CONTENEDORES ==================== */
+div {
+  background-color: white;
+  border-radius: 5px;
+  display: block;
+  unicode-bidi: isolate;
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 1200px; /* limita el ancho central */
+  width: 100%; /* usa todo el ancho posible sin desbordarse */
+}
+#grid-container {
+  margin: 50px auto; /* centra el grid */
+  padding: 0 40px; /* agrega un poco de aire interno */
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+
+
+div:hover {
+  background: linear-gradient(135deg, #789C54, #FFFFFF);
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(23, 77, 14, 0.3);
+}
+
+/* ==================== IMÁGENES ==================== */
+
+/* 📌 Imagen principal sin cambios */
+#fotoprincipal {
+  display: block;           /* Permite usar margin auto */
+  margin: 30px auto;        /* Centra horizontalmente */
+  width: 70%;               /* Se adapta al ancho de la pantalla */
+  max-width: 500px;        /* No pasa de su tamaño original */
+  height: auto;             /* Ajusta la altura proporcionalmente */
+  border-radius: 10px;      /* Bordes suaves */
+  object-fit: cover;        /* Evita deformación */
+}
+
+/* 🧁 Imágenes de las secciones (recetas) */
+.grid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 15px;
+  padding: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* ==================== GRID ==================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  justify-items: center;
+  align-items: start;
+}
+
+#grid-container {
+  margin-left: 155px;
+  margin-top: 50px;
+}
+
+h2 {
+  color: #7E4333;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ==================== BOTONES ==================== */
+.btn {
+  display: inline-block;
+  margin: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  background: #0D470B;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+}
+
+.btn:hover {
+  background: #522D13;
+  color: #fff;
+}
+
+/* ==================== FILTROS ==================== */
+#filtros {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  background-color: antiquewhite;
+}
+
+/* ==================== MODO OSCURO ==================== */
+.darkMode {
+  background-color: #161616;
+  color: #F2F2F2;
+}
+
+.darkMode .grid {
+  background-color: #161616;
+}
+
+.darkMode h2 {
+  color: white;
+}
+
+.darkMode div {
+  background-color: #2F2F2F;
+}
+
+.darkMode a {
+  color: white;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+/* Móviles */
+@media (max-width: 600px) {
+  #flex-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #flex-container a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  #fotoprincipal {
+    width: 90%;
+    height: auto;
+  }
+
+
+
+  #filtros {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+
+  h1, h2 {
+    font-size: 1.2em;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #flex-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+/* ======== FOOTER ======== */
+#footer-container {
+  background-color: #255538;
+  color: white;
+  display: flex;
+  justify-content: space-between; /* texto a los extremos */
+  align-items: center;
+  padding: 15px 40px;
+  flex-wrap: wrap; /* permite que se ajuste en pantallas pequeñas */
+  border-radius: 5px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#Elbitcook {
+  font-family: serif;
+  font-size: 1.3em;
+  margin: 0;
+}
+
+#bogotabitinstitute {
+  background: none;
+  padding: 0;
+}
+
+#footer {
+  margin: 0;
+  color: white;
+  font-size: 0.9em;
+  text-align: right;
+}
+
+/* Versión responsive */
+@media (max-width: 600px) {
+  #footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+#flex-container {
+  display: flex;
+  justify-content: space-between; /* distribuye elementos a los extremos */
+  align-items: center;
+  padding: 10px 40px;
+  background-color: #255538;
+  border-radius: 5px;
+  flex-wrap: wrap; /* evita que se rompa en pantallas pequeñas */
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#linkParaElForm {
+  padding: 6px 14px;
+  background-color: #0D470B;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+
+#linkParaElForm:hover {
+  background-color: #522D13;
+}
+#formulario {
+  background-color: #255538;
+  color: white;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+#formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#formulario input,
+#formulario textarea,
+#formulario select,
+#formulario button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  box-sizing: border-box;
+}
+
+#formulario button {
+  background-color: #0D470B;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#formulario button:hover {
+  background-color: #522D13;
+}
+#principal {
+  text-align: center !important;
+}
+/* Animación para mostrar/ocultar recetas */
+.grid div {
+  transition: all 0.3s ease;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.grid div.ocultar {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.grid div.mostrar {
+  opacity: 1;
+  transform: scale(1);
 }
 

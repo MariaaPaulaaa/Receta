@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Home</title>
     <link rel="stylesheet" href="./home.css">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
 </head>
@@ -21,92 +21,97 @@
     </header>
 
     <div class="principalfoto" id="image"></div>
-    <h1>
+<section class="news" id="principal"> 
+    <h1>Learn simple recipes and fast</h1>
+    <img src="img - Copie/5a80e6e1cd7c7ea0f50d200b0ad11587.png" alt="foto principal" id="fotoprincipal">
+    <h2>Our best recipes</h2>
+</section>
 
-        <p id="tituloprincipal">Learn simple recipes and fast
-            </p>
-        </h1>
-    <h2 id="recipe">Our best recipes</h2>
-    <div class="grid" id="grid-container">
-        <div id="receta1">
-         <a href="receta1.html">
-            <img src="./img - Copie/poutine.jpg" alt="poutine canadiense"/>
-            <h2>Simple Poutine</h2>
-            <ul>
-                <li>total:</li>
-                <li>preparation:</li>
-                <li>cooking:</li>
-            </ul>
-         </a>
-        </div>
-        <div id="receta2">
-         <a href="receta2.html">
-            <img src="./img - Copie/ajiaco.jpg" alt="ajiaco rolo"/>
-            <h2>Delicious Ajiaco</h2>
-            <ul>
-                <li>total:</li>
-                <li>preparation:</li>
-                <li>cooking:</li>
-            </ul>
-         </a>
-        </div>
-        <div id="receta3">
-            <a href="receta3.html">
-            <img src="./img - Copie/Bunuelos-Horiz.450.jpg" alt="bunuelos colombianos"/>
-            <h2>Perfect Buniuelos</h2>
-            <ul>
-                <li>total:</li>
-                <li>preparation:</li>
-                <li>cooking:</li>
-            </ul>
-        </a>
-        </div>
-        <div id="receta4">
-            <a href="receta4.html">
-            <img src="./img - Copie/patacones.jpg" alt="patacones"/>
-            <h2>Rounded Patacones</h2>
-            <ul>
-                <li>total:</li>
-                <li>preparation:</li>
-                <li>cooking:</li>
-            </ul>
-        </a>
-        </div>
-        <div id="receta5">
-            <a href="receta5.html">
-            <img src="./img - Copie/empanadas.jpg" alt="empanadas colombianas"/>
-            <h2>Amazing Empanadas</h2>
-            <ul>
-                <li>total:</li>
-                <li>preparation:</li>
-                <li>cooking:</li>
-            </ul>
-        </a>
-        </div>
-        <div id="receta6">
-            <a href="receta6.html">
-            <img src="./img - Copie/mojarra.jpg" alt="mojarra colombiana"/>
-            <h2>The best Mojarra</h2>
-            <ul>
-                <li>total:</li>
-                <li>preparation:</li>
-                <li>cooking:</li>
-            </ul>
-        </a>
-        </div>
-    </div>
+    <!---- botones de filtro -->
+     <section id="filtros">
+  <button class="btn active" data-categoria="todo">Todo</button>
+  <button class="btn" data-categoria="Comida-casera">Comida casera</button>
+  <button class="btn" data-categoria="Comida-rapida">Comida rápida</button>
+</section>
+
+      <!---- buscador aleatorio -->
+
+       <section id="busqueda">
+  <select id="buscador">
+    <option value="todo">🔎 Buscar receta...</option>
+    <option value="Simple Poutine">Simple Poutine</option>
+    <option value="Delicious Ajiaco">Delicious Ajiaco</option>
+    <option value="Perfect Buniuelos">Perfect Buniuelos</option>
+    <option value="Rounded Patacones">Rounded Patacones</option>
+    <option value="Amazing Empanadas">Amazing Empanadas</option>
+    <option value="The best Mojarra">The best Mojarra</option>
+  </select>
+</section>
+
+
+
+    <section class="grid" id="grid-container">
+  <div id="receta1" class="Comida-rapida">
+    <a href="receta1.html">
+      <img src="./img - Copie/poutine.jpg" alt="poutine canadiense" />
+      <h2>Simple Poutine</h2>
+      <a href="receta1.html" class="btn">see more</a>
+    </a>
+  </div>
+
+  <div id="receta2" class="Comida-casera">
+    <a href="receta2.html">
+      <img src="./img - Copie/ajiaco.jpg" alt="ajiaco rolo" />
+      <h2>Delicious Ajiaco</h2>
+      <a href="receta2.html" class="btn">see more</a>
+    </a>
+  </div>
+
+  <div id="receta3" class="Comida-rapida">
+    <a href="receta3.html">
+      <img src="./img - Copie/Bunuelos-Horiz.450.jpg" alt="bunuelos colombianos" />
+      <h2>Perfect Buñuelos</h2>
+      <a href="receta3.html" class="btn">see more</a>
+    </a>
+  </div>
+
+  <div id="receta4" class="Comida-casera">
+    <a href="receta4.html">
+      <img src="./img - Copie/patacones.jpg" alt="patacones" />
+      <h2>Rounded Patacones</h2>
+      <a href="receta4.html" class="btn">see more</a>
+    </a>
+  </div>
+
+  <div id="receta5" class="Comida-rapida">
+    <a href="receta5.html">
+      <img src="./img - Copie/empanadas.jpg" alt="empanadas colombianas" />
+      <h2>Amazing Empanadas</h2>
+      <a href="receta5.html" class="btn">see more</a>
+    </a>
+  </div>
+
+  <div id="receta6" class="Comida-casera">
+    <a href="receta6.html">
+      <img src="./img - Copie/mojarra.jpg" alt="mojarra colombiana" />
+      <h2>The best Mojarra</h2>
+      <a href="receta6.html" class="btn">see more</a>
+    </a>
+  </div>
+</section>
 </main>
-       
-    
-    <footer id="container-flex">
-        
+<footer id="footer-container">
         <p id="Elbitcook">BitCook</p>
         <div id="bogotabitinstitute">
-        <p id="footer">©2024 Bogota Institute of Technology<p/>
+            <p id="footer">©2024 Bogota Institute of Technology</p>
         </div>
     </footer>
-    <script src="./home.js"></script>
+
+    <script src="home.js"></script>
+</body>
+</html>
     
 
-</body>
+
+
 </html>

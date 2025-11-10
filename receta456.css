@@ -1,0 +1,132 @@
+body {
+     background-color: antiquewhite;
+     font-family: "DM Sans", sans-serif;
+     font-optical-sizing: auto;
+     font-weight: 300px;
+     font-style: normal;
+   }
+
+header {
+    background-color:#255538 ;
+    border-radius: 5px;
+    
+}
+
+#botondeluna{
+    width: 20px;
+    height: 20px;
+    border-radius: 50px;
+}
+footer{
+    background-color:#255538 ;
+    border-radius: 5;
+    height: 50px;
+    
+}
+#footer{
+    color: white;
+}
+#bitcook,
+button,
+#linkParaElForm{
+    
+    height: 35px;
+   
+    color: white;
+    padding: 5px;
+
+}
+#linkParaElForm{
+    padding-left: 1600px;
+}
+
+#container-flex{
+    display: flex;
+   justify-content: space-between;
+   
+}
+#bitcook,
+#Elbitcook
+{
+    font-family: serif;
+}
+#Elbitcook
+{
+    width: 350px;
+    height: 50px;
+   
+    color: white;
+    padding: 20px;
+}
+#bogotabitinstitute{
+    background-color: #255538;
+    padding: 5px;
+    padding-left: 1200px;
+}
+
+/*estilo para imagen y textos del principio */
+#principalfotoytexto {
+    
+    text-align: center;
+}
+#poutinegrande {
+    width: 1168px;
+    height: 735px;
+    margin-bottom: 30px;
+ }
+
+
+
+    /*para el modo oscuro*/
+.darkMode{
+    background-color: #161616;
+    color: #F2F2F2;
+    .grid{
+        background-color:#161616;
+    }
+    h2{
+        color: white;
+    }
+    div{
+        background-color: #2F2F2F;
+    }
+    a{
+        color: white;
+    }
+}
+
+
+/*menu de abajo para mas recetas*/
+nav {
+  margin-top: .5rem;
+}
+nav a {
+  color: white;
+  margin: 0 .5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.navbar {
+  position: relative;
+}
+
+
+.navbar a {
+  text-decoration: none;
+  color: #444;
+  background: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.navbar a:hover {
+  background-color: #A67D47;
+  color: #2D782A;
+  transform: scale(1.05);
+}
+

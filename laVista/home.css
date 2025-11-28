@@ -1,0 +1,163 @@
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #eaf5ea; /* fondo verde suave */
+    margin: 0;
+    color: #333;
+}
+
+/* Header */
+#flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background:#255538;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+#flex-container a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+#flex-container a:hover {
+    color: #c8e6c9;
+}
+#flex-container button img {
+    width: 35px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+#flex-container button img:hover {
+    transform: rotate(20deg);
+}
+
+/* Principal Foto */
+.principalfoto {
+    width: 150px;
+    height: 20px;
+    max-width: 100%;
+    background: url('./img/principal.jpg') center/cover no-repeat;
+    border-radius: 10px;
+    margin: 1rem 0;
+}
+
+/* Sección news */
+.news h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 1rem;
+    background: linear-gradient(90deg, #4CAF50, #81C784);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.news h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+/* Filtros */
+#filtros {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+#filtros .btn {
+    padding: 0.5rem 1.2rem;
+    margin: 0.3rem;
+    border: none;
+    border-radius: 50px;
+    background: #4CAF50;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#filtros .btn.active, #filtros .btn:hover {
+    background: #81C784;
+    transform: scale(1.1);
+}
+
+/* Buscador */
+#buscador {
+    display: block;
+    margin: 1rem auto 2rem auto;
+    padding: 0.5rem 1rem;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 25px;
+    border: 2px solid #4CAF50;
+    outline: none;
+    transition: all 0.3s ease;
+}
+#buscador:focus {
+    border-color: #81C784;
+    box-shadow: 0 0 10px rgba(129,199,132,0.5);
+}
+
+/* Grid Recetas */
+#grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+#grid-container div {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#grid-container div:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+#grid-container img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+#grid-container img:hover {
+    transform: scale(1.1);
+}
+#grid-container h2 {
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+}
+#grid-container .btn {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1.2rem;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #4CAF50, #81C784);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#grid-container .btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+#container-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #4CAF50;
+    color: white;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+#container-flex p {
+    margin: 0.3rem 0;
+    font-weight: 600;
+}

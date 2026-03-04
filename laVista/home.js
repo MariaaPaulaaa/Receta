@@ -48,4 +48,16 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
+
+
+const token = localStorage.getItem("token");
+
+    if (token) {
+        alert("Usuario logueado. Token detectado: " + token);
+    } else {
+        alert("Usuario NO logueado. No hay token.");
+    }
+
+
+
    

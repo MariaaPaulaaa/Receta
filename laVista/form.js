@@ -42,9 +42,38 @@ document.getElementById("passwordError").textContent = "La contraseña debe tene
 valido = false;
 }
 
-// si todo está bien
+
 if (valido) {
 document.getElementById("mensaje").textContent = "✅ Registro exitoso. ¡Gracias por compartir tu receta!";
 form.reset();
 }
 });
+
+
+
+
+
+document.getElementById("registroForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    
+    if (!email || !password) {
+        alert("Por favor llena todos los campos.");
+        return;
+    }
+
+    
+    const tokenSimulado = "TOKEN_DE_EJEMPLO_123456";
+
+    
+    localStorage.setItem("token", tokenSimulado);
+
+    alert("Login exitoso. Token guardado en LocalStorage.");
+
+    
+    window.location.href = "home.html";
+});
+

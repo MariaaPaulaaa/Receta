@@ -1,0 +1,41 @@
+<div class="recipe-detail-container" *ngIf="recipe; else notFound">
+    <header>
+        <a routerLink="/" class="back-link">← Back to Recipes</a>
+    </header>
+
+    <article>
+        <h1>{{ recipe.title }}</h1>
+
+        <div class="hero-image">
+            <img [src]="recipe.image" [alt]="recipe.title">
+        </div>
+
+        <section class="description">
+            <p>{{ recipe.description }}</p>
+        </section>
+
+        <div class="instructions-section" *ngIf="recipe.steps">
+            <h3>Instructions</h3>
+            <ol>
+                <li *ngFor="let step of recipe.steps; let i = index">
+                    <strong>Step {{ i + 1 }}:</strong> {{ step }}
+                </li>
+            </ol>
+        </div>
+
+        <div class="ingredients-section" *ngIf="recipe.ingredients">
+            <h3>Ingredients</h3>
+            <ul>
+                <li *ngFor="let item of recipe.ingredients">{{ item }}</li>
+            </ul>
+        </div>
+
+    </article>
+</div>
+
+<ng-template #notFound>
+    <div class="not-found">
+        <h2>Recipe not found</h2>
+        <a routerLink="/">Go Home</a>
+    </div>
+</ng-template>

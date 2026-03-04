@@ -1,0 +1,31 @@
+<div class="home-container">
+    <section class="hero-section">
+        <div class="hero-text">
+            <h2>Welcome to BitCook</h2>
+            <p>Explore a world of flavor with our curated collection of traditional and modern recipes. From crispy
+                snacks to hearty soups, find your next favorite dish here.</p>
+        </div>
+        <div class="hero-img-container">
+            <img src="assets/hero-image.png" alt="Fresh ingredients kitchen">
+        </div>
+    </section>
+
+    <h1>Our Recipes</h1>
+
+    <!-- Filter Buttons Removed by Request -->
+
+    <div class="search-container">
+        <input type="text" [(ngModel)]="searchTerm" (ngModelChange)="filterRecipes()"
+            placeholder="Search for recipes, ingredients, or categories..." class="search-input">
+    </div>
+
+    <div class="recipe-grid">
+        <app-recipe-card *ngFor="let recipe of filteredRecipes" [title]="recipe.title" [image]="recipe.image!"
+            [alt]="recipe.title" [category]="recipe.category" [link]="recipe.link!">
+        </app-recipe-card>
+    </div>
+
+    <div *ngIf="filteredRecipes.length === 0" class="no-results">
+        <p>No recipes found matching "{{searchTerm}}"</p>
+    </div>
+</div>

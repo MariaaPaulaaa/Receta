@@ -1,0 +1,10 @@
+.app-footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    margin-top: auto;
+    /* Pushes footer to bottom if flex container is used */
+    color: #666;
+    font-size: 0.9rem;
+}

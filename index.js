@@ -25,7 +25,7 @@ app.use(express.static(path.join(__dirname, 'public', 'browser')));
 app.use("/api", routes);
 
 // Catch-all route to serve the Angular index.html for unknown paths (for Angular routing to work)
-app.get('*', (req, res) => {
+app.use((req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'browser', 'index.html'));
 });
 
